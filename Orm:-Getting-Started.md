@@ -1,4 +1,4 @@
-# Eloquent: Getting Started
+# Orm: Getting Started
 
 - [Introduction](#introduction)
 - [Generating Model Classes](#generating-model-classes)
