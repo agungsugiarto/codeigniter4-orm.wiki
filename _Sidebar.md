@@ -79,7 +79,7 @@
   - [Introduction](#introduction)
   - [Available Methods](#available-methods)
   - [Custom Collections](#custom-collections)
-- [Eloquent: Mutators & Casting](#orm-mutators)
+- [Orm: Mutators & Casting](#orm-mutators)
   - [Introduction](#introduction)
   - [Accessors & Mutators](#accessors-and-mutators)
     - [Defining An Accessor](#defining-an-accessor)
